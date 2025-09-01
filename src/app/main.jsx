@@ -17,7 +17,7 @@ import { useAudioPlayer } from "expo-audio";
 import * as Notifications from "expo-notifications";
 
 // Custom notification sound - Add your own sound file here
-const NOTIFICATION_SOUND = null; // Will be set when you add your custom sound file
+const NOTIFICATION_SOUND = require("../assets/sounds/notification.mp3"); // Will be set when you add your custom sound file
 
 // Setup background notification handling
 Notifications.setNotificationHandler({
